@@ -9,6 +9,7 @@ My progress on SQL and database programming problems.
 |---|---|---|---|
 | 1 | [Prime Jersey](prime-jersey/README.md) | JOIN, ORDER BY, psycopg2 | [Python](prime-jersey/solution.py) |
 | 2 | [Team ID Cipher](team-id-cipher/README.md) | WHERE, ORDER BY, shift cipher | [Python](team-id-cipher/solution.py) |
+| 3 | [Jersey Number Lookup](jersey-number/README.md) | WHERE, file reading, query parameters | [Python](jersey-number/solution.py) |
 
 ## Tools used
 
